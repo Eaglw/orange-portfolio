@@ -6,7 +6,7 @@
     "email": "eaglw99@gmail.com",
     "phone": "+39 3311210249",
     "url": "https://eaglw.dev",
-    "summary": "Chemical Engineering Master's student with a hybrid profile bridging process engineering, computational physics, and advanced IT infrastructure. I combine a strong foundation in **physical modeling** (CFD, numerical analysis) with hands-on **operational tech skills**: from training **Machine Learning models** (CNNs) to deploying and managing **self-hosted server architectures** via Proxmox and Docker. Passionate about bringing data-driven automation and software reliability into industrial and engineering challenges.",
+    "summary": "Chemical Engineer and Research Fellow at the University of Naples Federico II, working on **Physics-Informed Neural Networks (PINNs)**. With a hybrid profile bridging process engineering, computational physics, and advanced IT infrastructure, I combine a strong foundation in **physical modeling** (CFD, numerical analysis) with hands-on **operational tech skills**: from scientific computing to deploying and managing **self-hosted server architectures** via Proxmox and Docker. Passionate about bringing data-driven automation and software reliability into industrial and engineering challenges.",
     "theme": "default",
     "location": {
       "address": "",
@@ -29,6 +29,30 @@
     ]
   },
   "work": [
+    {
+      "name": "University of Naples Federico II",
+      "position": "Research Fellow (1-Year Research Grant)",
+      "location_type": "On site",
+      "location": "Naples, Italy",
+      "url": "https://www.unina.it",
+      "startDate": "2026-12-01",
+      "endDate": null,
+      "summary": "1-year research fellowship focused on **Physics-Informed Neural Networks (PINNs)** at the University of Naples Federico II.",
+      "highlights": [
+        "Developing and applying Physics-Informed Neural Networks (PINNs) to physical and engineering problems."
+      ],
+      "responsibilities": [
+        "Researching and implementing Physics-Informed Neural Networks (PINNs) embedding physical governing equations into neural network training.",
+        "Bridging numerical modeling (CFD and computational methods) with scientific deep learning."
+      ],
+      "achievements": [],
+      "skills": [
+        "PINNs",
+        "Python",
+        "CFD",
+        "Computational Physics"
+      ]
+    },
     {
       "name": "NaLUG (Napoli Linux User Group)",
       "position": "Member and Speaker",
@@ -135,8 +159,8 @@
       "area": "Product Chemical Engineering",
       "studyType": "Master's Degree",
       "startDate": "2022-09-01",
-      "endDate": null,
-      "score": "",
+      "endDate": "2026-11-30",
+      "score": "110/110 cum laude",
       "courses": [
         "Machine Learning for Product and Process Engineering",
         "Computational Fluid Dynamics",
@@ -303,18 +327,6 @@
       "highlights": [
         "Proficient in managing complex geometries and mesh generation using Gmsh.",
         "Integrating numerical analysis into process evaluation for industrial applications."
-      ],
-      "url": "https://github.com/eaglw",
-      "github": "https://github.com/eaglw",
-      "category": "Engineering"
-    },
-    {
-      "name": "Machine Learning & Data Analysis",
-      "isActive": true,
-      "description": "Developed foundational and advanced models in Python for data pattern recognition and predictive analysis.",
-      "highlights": [
-        "Implementation of Convolutional Neural Networks (CNNs).",
-        "Advanced data visualization and statistical analysis of process data."
       ],
       "url": "https://github.com/eaglw",
       "github": "https://github.com/eaglw",

@@ -1,23 +1,8 @@
 ---
 import Section from "../Section.astro";
-import HTML from "@/icons/html.astro";
-import CSS from "@/icons/css.astro";
-import JavaScript from "@/icons/javascript.astro";
-import TypeScript from "@/icons/type.astro";
-import React from "@/icons/react.astro";
-import Node from "@/icons/node.astro";
-import MySQL from "@/icons/sql.astro";
 import Git from "@/icons/git.astro";
 import GitHub from "@/icons/GitHub.astro";
-import Tailwind from "@/icons/tailwind.astro";
-import Next from "@/icons/next.astro";
 import { skills } from "@cv";
-import Swift from "@/icons/swift.astro";
-import SwiftUI from "@/icons/swiftui.astro";
-import Kotlin from "@/icons/kotlin.astro";
-import Flutter from "@/icons/flutter.astro";
-import Figma from "@/icons/Figma.astro";
-import Gitlab from "@/icons/Gitlab.astro";
 import Python from "@/icons/Python.astro";
 import Linux from "@/icons/Linux.astro";
 import Docker from "@/icons/Docker.astro";
@@ -27,25 +12,15 @@ import Proxmox from "@/icons/Proxmox.astro";
 import MATLAB from "@/icons/MATLAB.astro";
 import n8n from "@/icons/n8n.astro";
 import networking from "@/icons/networking.astro";
+import OpenFOAM from "@/icons/OpenFOAM.astro";
+import Comsol from "@/icons/Comsol.astro";
+import Gmsh from "@/icons/Gmsh.astro";
+import Aspen from "@/icons/Aspen.astro";
+import LAMMPS from "@/icons/LAMMPS.astro";
 
 const SKILLS_ICONS: Record<string, any> = {
-	HTML,
-	CSS,
-	JavaScript,
-	TypeScript,
-	React,
-	Node,
-	MySQL,
 	Git,
 	GitHub,
-	Next,
-	Tailwind,
-	Swift,
-	SwiftUI,
-	Kotlin,
-	Flutter,
-	Figma,
-	Gitlab,
 	Python,
 	Linux,
 	Docker,
@@ -55,6 +30,11 @@ const SKILLS_ICONS: Record<string, any> = {
 	MATLAB,
 	n8n,
 	networking,
+	OpenFOAM,
+	Comsol,
+	Gmsh,
+	Aspen,
+	LAMMPS,
 };
 
 const SKILLS_NAME_MAP: Record<string, string> = {
@@ -62,11 +42,15 @@ const SKILLS_NAME_MAP: Record<string, string> = {
 	"Bash scripting": "Bash",
 	"Linux administration": "Linux",
 	"C++": "Cpp",
-	"Next.js": "Next",
 	"Proxmox virtualization": "Proxmox",
 	"MATLAB": "MATLAB",
 	"n8n automation": "n8n",
 	"Networking": "networking",
+	"OpenFOAM (CFD)": "OpenFOAM",
+	"Comsol Multiphysics": "Comsol",
+	"Gmsh": "Gmsh",
+	"Aspen Plus": "Aspen",
+	"LAMMPS": "LAMMPS",
 };
 ---
 
